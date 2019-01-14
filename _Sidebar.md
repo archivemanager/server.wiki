@@ -1,7 +1,0 @@
-Home
-Data Dictionary
-Data Management
-Repositories
-Search
-Administration
-Development
